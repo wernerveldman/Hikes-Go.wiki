@@ -21,9 +21,9 @@ Dit bestand ziet er als volgt uit:
 </markers>`
 
 Elke regel bevat de informatie om van een huidige locatie naar de volgende te komen:
-`<marker **id="1"** **lat="53.171845"** **lng="6.377133"** **next="53.190966, 6.413642"** **text="Het is** tijd voor Sinterkerst Go. Als jullie dit lezen hebben jullie je netjes verzameld bij het clubgebouw. Na het sluiten van dit bericht vinden jullie op deze pagina het coördinaat van de eerste locatie. Hier en ook alleen hier (nou ja in een straal van 200 meter) krijgen jullie het volgende coördinaat (als je hier op klikt zie je de locatie in maps). Zo helpen we jullie op weg naar Sinterkerst 2016. Je kan deze pagina gewoon open laten staan, je locatie wordt vanzelf bijgewerkt." /> `
+`<marker id="1" lat="53.171845" lng="6.377133" next="53.190966, 6.413642" text="Het is tijd voor Sinterkerst Go. Als jullie dit lezen hebben jullie je netjes verzameld bij het clubgebouw. Na het sluiten van dit bericht vinden jullie op deze pagina het coördinaat van de eerste locatie. Hier en ook alleen hier (nou ja in een straal van 200 meter) krijgen jullie het volgende coördinaat (als je hier op klikt zie je de locatie in maps). Zo helpen we jullie op weg naar Sinterkerst 2016. Je kan deze pagina gewoon open laten staan, je locatie wordt vanzelf bijgewerkt." /> `
 
-het `id` geeft de volgorde aan (is alleen voor de leesbaarheid).
+het **`id`** geeft de volgorde aan (is alleen voor de leesbaarheid).
 de `lat` en `lng` geven de lengte en breedtegraad aan van de locatie waar je binnen 200 meter moet zijn wil deze melding zichtbaar worden.
 `next` geeft het volgende coördinaat aan waar naartoe gegaan moet worden (teven nodig voor google maps link)
 `text` zijn optionele mededelingen voor de spelers
