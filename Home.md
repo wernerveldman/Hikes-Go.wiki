@@ -4,10 +4,9 @@ Hikes Go is een digitaal spel wat je speelt in de echte wereld. Een beetje een m
 
 Een van de bestanden in locations.xml
 Dit bestand ziet er als volgt uit:
+
 `<?xml version="1.0"?>
 <markers>
-<marker id="1" lat="52.598697" lng="6.3965377" next="53.1554941, 6.3766865" text="Welkom in Balkbrug, je bent wel verdwaald!" />
-<marker id="1" lat="53.155584" lng="6.379025" next="53.155584, 6.379025" text="Wat moet dat bij mijn huis ?" />  
 <marker id="1" lat="53.171845" lng="6.377133" next="53.190966, 6.413642" text="Het is tijd voor Sinterkerst Go. Als jullie dit lezen hebben jullie je netjes verzameld bij het clubgebouw. Na het sluiten van dit bericht vinden jullie op deze pagina het coördinaat van de eerste locatie. Hier en ook alleen hier (nou ja in een straal van 200 meter) krijgen jullie het volgende coördinaat (als je hier op klikt zie je de locatie in maps). Zo helpen we jullie opweg naar Sinterkerst 2016. Je kan deze pagina gewoon open laten staan, je locatie wordt vanzelf bijgewerkt." />  
 <marker id="2" lat="53.190966" lng="6.413642" next="53.215024, 6.501009" text=""/>
 <marker id="3" lat="53.215024" lng="6.501009" next="53.218587, 6.517383" text="Ben jij niet de bestuurder? Dan heb je geluk en zou ik hier binnen lekker even wat bier halen." />
@@ -21,4 +20,10 @@ Dit bestand ziet er als volgt uit:
 <marker id="11" lat="53.096485" lng="6.693139" next="" text="Tijd voor eten en bier. Welkom bij de Rangers Zuidlaren."/>
 </markers>`
 
+Elke regel bevat de informatie om van een huidige locatie naar de volgende te komen:
+`<marker id="1" lat="53.171845" lng="6.377133" next="53.190966, 6.413642" text="Het is tijd voor Sinterkerst Go. Als jullie dit lezen hebben jullie je netjes verzameld bij het clubgebouw. Na het sluiten van dit bericht vinden jullie op deze pagina het coördinaat van de eerste locatie. Hier en ook alleen hier (nou ja in een straal van 200 meter) krijgen jullie het volgende coördinaat (als je hier op klikt zie je de locatie in maps). Zo helpen we jullie op weg naar Sinterkerst 2016. Je kan deze pagina gewoon open laten staan, je locatie wordt vanzelf bijgewerkt." /> `
 
+het `id` geeft de volgorde aan (is alleen voor de leesbaarheid).
+de `lat` en `lng` geven de lengte en breedtegraad aan van de locatie waar je binnen 200 meter moet zijn wil deze melding zichtbaar worden.
+`next` geeft het volgende coördinaat aan waar naartoe gegaan moet worden (teven nodig voor google maps link)
+`text` zijn optionele mededelingen voor de spelers
